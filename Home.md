@@ -1,1 +1,1 @@
-Welcome to the project-pomodoro wiki!
+Welcome to the project-pomodoro wiki! Please go to our UML Diagram ->
